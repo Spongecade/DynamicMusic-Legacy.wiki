@@ -1,2 +1,1 @@
-Welcome to the DynamicMusic-Legacy wiki!
-Wiki is a WIP
+Welcome to the DynamicMusic-Legacy wiki! (WIP)
